@@ -72,6 +72,9 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   transition: transform .3s var(--suave);
 }
 .menu a:hover::after, .menu a.ativo::after { transform: scaleX(1); }
+.menu .menu-contato { padding: .4rem 1.15rem; border-radius: 999px; background: var(--ouro); color: #2b1534; font-weight: 600; transition: background-color .25s; }
+.menu .menu-contato:hover { background: #ffc263; }
+.menu .menu-contato::after { display: none; }
 .acoes { display: flex; gap: .25rem; }
 .botao-icone { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; transition: background-color .2s; }
 .botao-icone:hover { background: rgb(255 255 255 / .12); }
@@ -81,7 +84,8 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 
 /* ===== CAPA ===== */
 .capa {
-  min-height: 100vh; min-height: 100svh;
+  /* Desconta a faixa do percurso, que aparece logo abaixo */
+  min-height: calc(100vh - 88px); min-height: calc(100svh - 88px);
   display: grid; align-items: center;
   padding: 7rem 1.25rem 4rem;
   color: var(--capa-texto);
@@ -132,10 +136,20 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .linha:nth-child(3) > span { animation-delay: .24s; }
 .resumo, .capa-botoes, .retrato { animation: surgir .9s .4s ease-out backwards; }
 
+/* ===== PERCURSO ===== */
+.percurso { background: var(--ouro); color: #2b1534; }
+.percurso ol { max-width: 1160px; margin: 0 auto; padding: 0 1.25rem; display: grid; grid-template-columns: repeat(4, 1fr); }
+.percurso a {
+  display: flex; align-items: baseline; gap: .6rem; min-height: 88px; padding: 1.75rem 0;
+  font-family: var(--fonte-titulo); font-weight: 700; font-size: 1.3rem; line-height: 1.5;
+}
+.percurso span { font-family: var(--fonte-texto); font-weight: 500; font-size: 1rem; font-variant-numeric: tabular-nums; }
+.percurso a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
+.percurso a:focus-visible { outline-color: #2b1534; outline-offset: -6px; }
+
 /* ===== SEÇÕES ===== */
 .secao { max-width: 1160px; margin: 0 auto; padding: 6rem 1.25rem; }
 .faixa { background: var(--fundo-2); transition: background-color .3s; }
-#projetos { padding-top: 1rem; }
 .titulo { display: flex; align-items: center; gap: 1rem; margin-bottom: 3rem; }
 .titulo h2 { font-size: clamp(1.8rem, 4vw, 2.6rem); letter-spacing: -.02em; }
 .titulo-icone {
@@ -146,6 +160,12 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 h3 { font-size: 1.3rem; }
 .lugar, .periodo { color: var(--texto-2); }
 .periodo { font-weight: 600; font-variant-numeric: tabular-nums; }
+
+/* ===== O QUE ENTREGO ===== */
+.chamada { font-size: clamp(2rem, 5vw, 3.25rem); letter-spacing: -.02em; max-width: 16ch; margin-bottom: 3rem; }
+.entregas { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3rem; }
+.entrega .icone { width: 40px; height: 40px; stroke-width: 1.4; color: var(--destaque); margin-bottom: 1rem; }
+.entrega p { margin-top: .6rem; color: var(--texto-2); }
 
 /* ===== EXPERIÊNCIA ===== */
 .linha-tempo { position: relative; --x: 220px; }
@@ -222,7 +242,8 @@ h3 { font-size: 1.3rem; }
   display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 2rem 4rem;
 }
 .rodape h2 { font-size: clamp(2rem, 5vw, 3.25rem); letter-spacing: -.02em; }
-.contatos { display: grid; grid-template-columns: repeat(2, auto); gap: .5rem 2.5rem; }
+.rodape-texto { max-width: 44ch; margin-top: 1rem; color: var(--capa-texto-2); }
+.contatos { display: grid; gap: .5rem; }
 .contatos a, .contatos span { display: inline-flex; align-items: center; gap: .65rem; min-height: 44px; }
 .contatos .icone { color: var(--ouro); }
 .contatos a:hover { text-decoration: underline; text-decoration-color: var(--ouro); text-underline-offset: 5px; }
@@ -247,11 +268,17 @@ html:not(.js) .linha-tempo::after, html:not(.js) .nivel .cheio::before { transfo
   .aberto .menu { display: flex; }
   .menu a { padding: .8rem 0; }
   .menu a::after { right: auto; width: 40px; }
+  .menu .menu-contato { align-self: flex-start; margin-top: .75rem; padding: .7rem 1.5rem; }
 
   .capa { padding-top: 6rem; }
   .capa-conteudo { grid-template-columns: 1fr; gap: 2.5rem; }
   .retrato { order: -1; width: 210px; justify-self: start; }
   .retrato-contorno { transform: translate(12px, 12px); }
+
+  .percurso ol { grid-template-columns: 1fr 1fr; padding-block: .75rem; }
+  .percurso a { min-height: 48px; padding: .6rem 0; font-size: 1.1rem; }
+  .chamada { margin-bottom: 2rem; }
+  .entregas { grid-template-columns: 1fr; gap: 2.25rem; }
 
   .secao { padding-block: 4rem; }
   .titulo { margin-bottom: 2rem; }
@@ -264,7 +291,6 @@ html:not(.js) .linha-tempo::after, html:not(.js) .nivel .cheio::before { transfo
   .idiomas, .projetos { grid-template-columns: 1fr; }
   .projeto-destaque .projeto-icone { margin-bottom: 2.5rem; }
 }
-@media (max-width: 480px) { .contatos { grid-template-columns: 1fr; } }
 
 /* ===== QUEM PREFERE MENOS MOVIMENTO ===== */
 @media (prefers-reduced-motion: reduce) {
@@ -289,6 +315,10 @@ html:not(.js) .linha-tempo::after, html:not(.js) .nivel .cheio::before { transfo
   .projeto .etiquetas, .projeto .projeto-icone { display: none; }
   .projeto p { margin-bottom: 0; max-width: none; }
   .vaga ul { max-width: none; gap: 1mm; margin-top: 1.5mm; }
+  /* No PDF volta a ordem de currículo: experiência, formação e projetos */
+  main { display: flex; flex-direction: column; }
+  #projetos { order: 1; }
+  .percurso, #entrego, .rodape-texto { display: none; }
   .topo, .capa-botoes, .seta, .retrato-contorno { display: none; }
   .js .revelar { opacity: 1; transform: none; }
   .capa { min-height: 0; padding: 0 0 6mm; }
@@ -300,7 +330,7 @@ html:not(.js) .linha-tempo::after, html:not(.js) .nivel .cheio::before { transfo
   .frase { font-size: 14pt; letter-spacing: 0; margin: 2mm 0; }
   .frase .linha, .frase .linha > span { display: inline; }
   .frase em { color: var(--destaque); }
-  .secao, #projetos { padding: 5mm 0; }
+  .secao { width: 100%; padding: 5mm 0; }
   .titulo { margin-bottom: 4mm; gap: 3mm; break-after: avoid; }
   .titulo h2 { font-size: 15pt; }
   .titulo-icone, [data-tema='escuro'] .titulo-icone { width: auto; height: auto; background: none; color: var(--destaque); }

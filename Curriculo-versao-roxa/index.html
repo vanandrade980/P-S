@@ -47,11 +47,12 @@
   <!-- ===== MENU ===== -->
   <header class="topo" id="topo">
     <a class="marca" href="#inicio" aria-label="Voltar ao início">VA</a>
-    <nav class="menu" id="menu" aria-label="Seções do currículo">
+    <nav class="menu" id="menu" aria-label="Seções da página">
+      <a href="#entrego">O que entrego</a>
+      <a href="#projetos">Projetos</a>
       <a href="#experiencia">Experiência</a>
       <a href="#formacao">Formação</a>
-      <a href="#idiomas">Idiomas</a>
-      <a href="#projetos">Projetos</a>
+      <a class="menu-contato" href="#contato">Contato</a>
     </nav>
     <div class="acoes">
       <button class="botao-icone" id="botao-tema" type="button" aria-label="Alternar tema claro e escuro">
@@ -66,7 +67,7 @@
 
   <main>
 
-    <!-- ===== 1. FOTO E FRASE ===== -->
+    <!-- ===== 1. CAPA: quem é e chamada principal ===== -->
     <section class="capa" id="inicio">
       <div class="capa-conteudo">
         <div class="capa-texto">
@@ -78,8 +79,8 @@
           </p>
           <p class="resumo">Construí onze anos de carreira em meios de pagamento, do atendimento à liderança de produto. Conheço o produto pelos dois lados: o de quem opera e o de quem constrói.</p>
           <div class="capa-botoes">
-            <a class="botao botao-cheio" href="#experiencia">Ver trajetória <svg class="icone"><use href="#i-baixo"/></svg></a>
-            <button class="botao botao-borda" id="botao-pdf" type="button">Salvar em PDF <svg class="icone"><use href="#i-baixar"/></svg></button>
+            <a class="botao botao-cheio" href="#contato">Vamos conversar</a>
+            <a class="botao botao-borda" href="#projetos">Ver projetos <svg class="icone"><use href="#i-baixo"/></svg></a>
           </div>
         </div>
 
@@ -97,7 +98,81 @@
       </div>
     </section>
 
-    <!-- ===== 2. EXPERIÊNCIA ===== -->
+    <!-- ===== 2. PERCURSO: resumo da carreira, cada passo leva à vaga ===== -->
+    <nav class="percurso" aria-label="Resumo da carreira">
+      <ol>
+        <li><a href="#vaga-atendimento"><span>2014</span> Atendimento</a></li>
+        <li><a href="#vaga-backoffice"><span>2020</span> Backoffice</a></li>
+        <li><a href="#vaga-operacoes"><span>2023</span> Operações</a></li>
+        <li><a href="#vaga-produto"><span>2025</span> Produto</a></li>
+      </ol>
+    </nav>
+
+    <!-- ===== 3. O QUE ENTREGO ===== -->
+    <section class="secao" id="entrego">
+      <h2 class="chamada revelar">O que eu levo para o seu time</h2>
+      <div class="entregas">
+        <article class="entrega revelar">
+          <svg class="icone"><use href="#i-conexao"/></svg>
+          <h3>Produto em ambiente regulado</h3>
+          <p>Conduzo discovery e priorização em Open Finance considerando, desde o início, as exigências regulatórias, de auditoria e de segurança da informação.</p>
+        </article>
+        <article class="entrega revelar">
+          <svg class="icone"><use href="#i-grafico"/></svg>
+          <h3>Operação com eficiência e escala</h3>
+          <p>Já coordenei Governança de Atendimento, Fábrica e Delivery, com novos procedimentos, automação de processos e gestão de SLAs.</p>
+        </article>
+        <article class="entrega revelar">
+          <svg class="icone"><use href="#i-codigo"/></svg>
+          <h3>IA no trabalho de produto</h3>
+          <p>Aplico IA ao discovery, ao refinamento técnico, à pesquisa de mercado e à análise de documentação regulatória.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== 4. PROJETOS ===== -->
+    <section class="faixa" id="projetos">
+      <div class="secao">
+        <div class="titulo revelar">
+          <span class="titulo-icone"><svg class="icone"><use href="#i-projetos"/></svg></span>
+          <h2>Projetos</h2>
+        </div>
+        <div class="projetos">
+          <article class="projeto projeto-destaque revelar">
+            <svg class="icone projeto-icone"><use href="#i-conexao"/></svg>
+            <h3>Open Finance dentro de casa</h3>
+            <p>Atuei na linha de frente da internalização da detentora de contas do Open Finance na MagaluPay e na implementação da API de Pagamentos V5.</p>
+            <ul class="etiquetas"><li>Open Finance</li><li>API de Pagamentos V5</li><li>Regulatório</li></ul>
+          </article>
+          <article class="projeto revelar">
+            <svg class="icone projeto-icone"><use href="#i-celular"/></svg>
+            <h3>Jornada de pagamento no mobile</h3>
+            <p>Coordenei a migração do front-end da jornada de pagamento, de Web para Mobile.</p>
+            <ul class="etiquetas"><li>Open Finance</li><li>Mobile</li></ul>
+          </article>
+          <article class="projeto revelar">
+            <svg class="icone projeto-icone"><use href="#i-cartao"/></svg>
+            <h3>Migração dos cartões</h3>
+            <p>Coordenei a troca de processadora dos cartões pré-pagos e a mudança de bandeira, de Visa para Mastercard.</p>
+            <ul class="etiquetas"><li>Cartões</li><li>Processadora</li></ul>
+          </article>
+          <article class="projeto revelar">
+            <svg class="icone projeto-icone"><use href="#i-grafico"/></svg>
+            <h3>Cadastro Positivo com a Nuclea</h3>
+            <p>Coordenei a integração com a Nuclea, meu primeiro projeto técnico.</p>
+            <ul class="etiquetas"><li>Integração</li><li>Cadastro Positivo</li></ul>
+          </article>
+          <article class="projeto revelar">
+            <svg class="icone projeto-icone"><use href="#i-site"/></svg>
+            <h3>BaaS e site de atendimento</h3>
+            <p>Coordenei a desmobilização do produto BaaS e a migração do site de atendimento.</p>
+            <ul class="etiquetas"><li>BaaS</li><li>Atendimento</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 5. EXPERIÊNCIA ===== -->
     <section class="secao" id="experiencia">
       <div class="titulo revelar">
         <span class="titulo-icone"><svg class="icone"><use href="#i-maleta"/></svg></span>
@@ -106,7 +181,7 @@
 
       <!-- Para adicionar um emprego, copie um <li> inteiro -->
       <ol class="linha-tempo" id="linha-tempo">
-        <li class="revelar">
+        <li class="revelar" id="vaga-produto">
           <p class="periodo">Out/2025 a Nov/2026</p>
           <div class="vaga">
             <h3>Product Owner, Open Finance</h3>
@@ -119,7 +194,7 @@
             </ul>
           </div>
         </li>
-        <li class="revelar">
+        <li class="revelar" id="vaga-operacoes">
           <p class="periodo">Nov/2023 a Set/2025</p>
           <div class="vaga">
             <h3>Coordenadora de Operações</h3>
@@ -132,7 +207,7 @@
             </ul>
           </div>
         </li>
-        <li class="revelar">
+        <li class="revelar" id="vaga-backoffice">
           <p class="periodo">Nov/2020 a Nov/2023</p>
           <div class="vaga">
             <h3>Supervisora de Backoffice</h3>
@@ -144,7 +219,7 @@
             </ul>
           </div>
         </li>
-        <li class="revelar">
+        <li class="revelar" id="vaga-atendimento">
           <p class="periodo">Out/2014 a Out/2020</p>
           <div class="vaga">
             <h3>Supervisora de Atendimento</h3>
@@ -159,7 +234,7 @@
       </ol>
     </section>
 
-    <!-- ===== 3. FORMAÇÃO ===== -->
+    <!-- ===== 6. FORMAÇÃO E IDIOMAS ===== -->
     <section class="faixa" id="formacao">
       <div class="secao">
         <div class="titulo revelar">
@@ -196,76 +271,38 @@
             <p class="periodo">Métodos e ferramentas</p>
             <ul class="etiquetas"><li>Scrum</li><li>Kanban</li><li>Gestão de backlog</li><li>Discovery</li><li>Claude</li><li>Gemini</li><li>NotebookLM</li><li>Excel avançado</li></ul>
           </article>
+          <!-- Cada class="cheio" pinta um dos 5 blocos -->
+          <article class="curso">
+            <p class="periodo">Idiomas</p>
+            <div class="idiomas">
+              <div class="idioma revelar">
+                <h3>Português</h3>
+                <p>Nativo</p>
+                <div class="nivel" aria-hidden="true"><span class="cheio" style="--i:0"></span><span class="cheio" style="--i:1"></span><span class="cheio" style="--i:2"></span><span class="cheio" style="--i:3"></span><span class="cheio" style="--i:4"></span></div>
+              </div>
+              <div class="idioma revelar">
+                <h3>Espanhol</h3>
+                <p>Básico</p>
+                <div class="nivel" aria-hidden="true"><span class="cheio" style="--i:0"></span><span style="--i:1"></span><span style="--i:2"></span><span style="--i:3"></span><span style="--i:4"></span></div>
+              </div>
+            </div>
+          </article>
         </div>
-      </div>
-    </section>
-
-    <!-- ===== 4. IDIOMAS ===== -->
-    <section class="secao" id="idiomas">
-      <div class="titulo revelar">
-        <span class="titulo-icone"><svg class="icone"><use href="#i-idiomas"/></svg></span>
-        <h2>Idiomas</h2>
-      </div>
-      <!-- Cada class="cheio" pinta um dos 5 blocos -->
-      <div class="idiomas">
-        <div class="idioma revelar">
-          <h3>Português</h3>
-          <p>Nativo</p>
-          <div class="nivel" aria-hidden="true"><span class="cheio" style="--i:0"></span><span class="cheio" style="--i:1"></span><span class="cheio" style="--i:2"></span><span class="cheio" style="--i:3"></span><span class="cheio" style="--i:4"></span></div>
-        </div>
-        <div class="idioma revelar">
-          <h3>Espanhol</h3>
-          <p>Básico</p>
-          <div class="nivel" aria-hidden="true"><span class="cheio" style="--i:0"></span><span style="--i:1"></span><span style="--i:2"></span><span style="--i:3"></span><span style="--i:4"></span></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== 5. PROJETOS ===== -->
-    <section class="secao" id="projetos">
-      <div class="titulo revelar">
-        <span class="titulo-icone"><svg class="icone"><use href="#i-projetos"/></svg></span>
-        <h2>Projetos</h2>
-      </div>
-      <div class="projetos">
-        <article class="projeto projeto-destaque revelar">
-          <svg class="icone projeto-icone"><use href="#i-conexao"/></svg>
-          <h3>Open Finance dentro de casa</h3>
-          <p>Atuei na linha de frente da internalização da detentora de contas do Open Finance na MagaluPay e na implementação da API de Pagamentos V5.</p>
-          <ul class="etiquetas"><li>Open Finance</li><li>API de Pagamentos V5</li><li>Regulatório</li></ul>
-        </article>
-        <article class="projeto revelar">
-          <svg class="icone projeto-icone"><use href="#i-celular"/></svg>
-          <h3>Jornada de pagamento no mobile</h3>
-          <p>Coordenei a migração do front-end da jornada de pagamento, de Web para Mobile.</p>
-          <ul class="etiquetas"><li>Open Finance</li><li>Mobile</li></ul>
-        </article>
-        <article class="projeto revelar">
-          <svg class="icone projeto-icone"><use href="#i-cartao"/></svg>
-          <h3>Migração dos cartões</h3>
-          <p>Coordenei a troca de processadora dos cartões pré-pagos e a mudança de bandeira, de Visa para Mastercard.</p>
-          <ul class="etiquetas"><li>Cartões</li><li>Processadora</li></ul>
-        </article>
-        <article class="projeto revelar">
-          <svg class="icone projeto-icone"><use href="#i-grafico"/></svg>
-          <h3>Cadastro Positivo com a Nuclea</h3>
-          <p>Coordenei a integração com a Nuclea, meu primeiro projeto técnico.</p>
-          <ul class="etiquetas"><li>Integração</li><li>Cadastro Positivo</li></ul>
-        </article>
-        <article class="projeto revelar">
-          <svg class="icone projeto-icone"><use href="#i-site"/></svg>
-          <h3>BaaS e site de atendimento</h3>
-          <p>Coordenei a desmobilização do produto BaaS e a migração do site de atendimento.</p>
-          <ul class="etiquetas"><li>BaaS</li><li>Atendimento</li></ul>
-        </article>
       </div>
     </section>
   </main>
 
-  <!-- ===== CONTATO ===== -->
-  <footer class="rodape">
+  <!-- ===== 7. CONTATO ===== -->
+  <footer class="rodape" id="contato">
     <div class="rodape-conteudo">
-      <h2>Vamos conversar?</h2>
+      <div>
+        <h2>Vamos conversar?</h2>
+        <p class="rodape-texto">Escreva para falar de produto, Open Finance ou meios de pagamento. Se preferir, leve o currículo em PDF.</p>
+        <div class="capa-botoes">
+          <a class="botao botao-cheio" href="mailto:vanessa.andrade.980980@gmail.com">Enviar e-mail <svg class="icone"><use href="#i-email"/></svg></a>
+          <button class="botao botao-borda" id="botao-pdf" type="button">Salvar em PDF <svg class="icone"><use href="#i-baixar"/></svg></button>
+        </div>
+      </div>
       <ul class="contatos">
         <li><a href="mailto:vanessa.andrade.980980@gmail.com"><svg class="icone"><use href="#i-email"/></svg>vanessa.andrade.980980@gmail.com</a></li>
         <li><a href="tel:+5511989945440"><svg class="icone"><use href="#i-celular"/></svg>(11) 98994-5440</a></li>
