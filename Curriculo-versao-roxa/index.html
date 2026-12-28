@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vanessa Andrade | Currículo</title>
+  <meta name="description" content="Currículo de Vanessa Andrade: experiência profissional, formação, idiomas e projetos.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    // Roda antes da página aparecer, para não piscar no tema errado
+    document.documentElement.classList.add('js');
+    try {
+      const salvo = localStorage.getItem('tema');
+      const escuro = salvo ? salvo === 'escuro' : matchMedia('(prefers-color-scheme: dark)').matches;
+      if (escuro) document.documentElement.dataset.tema = 'escuro';
+    } catch (e) {}
+  </script>
+</head>
+<body>
+
+  <!-- ===== ÍCONES (usados com <use href="#i-nome">) ===== -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-maleta" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12.5h18M12 11.5v2"/></symbol>
+    <symbol id="i-formacao" viewBox="0 0 24 24"><path d="M12 4 2 9l10 5 10-5-10-5Z"/><path d="M6 11.2V16c0 1.4 2.7 3 6 3s6-1.6 6-3v-4.8M22 9v6"/></symbol>
+    <symbol id="i-idiomas" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.400 5.600 12 3Z"/></symbol>
+    <symbol id="i-projetos" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 12.500 9 5 9-5M3 16.500l9 5 9-5"/></symbol>
+    <symbol id="i-email" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.500 7 8.500 6 8.500-6"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.500V17M8 7.200v.1M12 17v-6.500M12 13.500c0-1.800 1-3 2.500-3s2.500 1.200 2.500 3V17"/></symbol>
+    <symbol id="i-codigo" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.500 4.500l-3 15"/></symbol>
+    <symbol id="i-local" viewBox="0 0 24 24"><path d="M12 21.500s7-6.300 7-11.500a7 7 0 1 0-14 0c0 5.200 7 11.500 7 11.500Z"/><circle cx="12" cy="10" r="2.500"/></symbol>
+    <symbol id="i-baixar" viewBox="0 0 24 24"><path d="M12 4v11M7.500 11 12 15.500 16.500 11M4 20h16"/></symbol>
+    <symbol id="i-seta" viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></symbol>
+    <symbol id="i-baixo" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></symbol>
+    <symbol id="i-lua" viewBox="0 0 24 24"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500Z"/></symbol>
+    <symbol id="i-sol" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.500v2M12 19.500v2M2.500 12h2M19.500 12h2M5.300 5.300l1.400 1.400M17.300 17.300l1.400 1.400M18.700 5.300l-1.400 1.400M6.700 17.300l-1.400 1.400"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-site" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M6.500 6.500v.1M9.500 6.500v.1"/></symbol>
+    <symbol id="i-grafico" viewBox="0 0 24 24"><path d="M4 4v16h16"/><path d="m8 15 3.500-4 3 2.500L20 7"/></symbol>
+    <symbol id="i-cartao" viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="M2.5 10h19M6 15h4"/></symbol>
+    <symbol id="i-conexao" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><circle cx="5" cy="5" r="2"/><circle cx="19" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m6.500 6.500 3.400 3.400M17.500 6.500l-3.400 3.400M6.500 17.500l3.400-3.400M17.500 17.500l-3.400-3.400"/></symbol>
+    <symbol id="i-celular" viewBox="0 0 24 24"><rect x="7" y="2.500" width="10" height="19" rx="2"/><path d="M11 18.500h2"/></symbol>
+  </svg>
+
+  <!-- ===== MENU ===== -->
+  <header class="topo" id="topo">
+    <a class="marca" href="#inicio" aria-label="Voltar ao início">VA</a>
+    <nav class="menu" id="menu" aria-label="Seções do currículo">
+      <a href="#experiencia">Experiência</a>
+      <a href="#formacao">Formação</a>
+      <a href="#idiomas">Idiomas</a>
+      <a href="#projetos">Projetos</a>
+    </nav>
+    <div class="acoes">
+      <button class="botao-icone" id="botao-tema" type="button" aria-label="Alternar tema claro e escuro">
+        <svg class="icone so-claro"><use href="#i-lua"/></svg>
+        <svg class="icone so-escuro"><use href="#i-sol"/></svg>
+      </button>
+      <button class="botao-icone botao-menu" id="botao-menu" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+        <svg class="icone"><use href="#i-menu"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== 1. FOTO E FRASE ===== -->
+    <section class="capa" id="inicio">
+      <div class="capa-conteudo">
+        <div class="capa-texto">
+          <h1 class="nome">Vanessa Andrade <span>Product Owner em Open Finance e meios de pagamento</span></h1>
+          <p class="frase">
+            <span class="linha"><span>Boas ideias</span></span>
+            <span class="linha"><span>merecem <em>sair</em></span></span>
+            <span class="linha"><span><em>do papel.</em></span></span>
+          </p>
+          <p class="resumo">Construí onze anos de carreira em meios de pagamento, do atendimento à liderança de produto. Conheço o produto pelos dois lados: o de quem opera e o de quem constrói.</p>
+          <div class="capa-botoes">
+            <a class="botao botao-cheio" href="#experiencia">Ver trajetória <svg class="icone"><use href="#i-baixo"/></svg></a>
+            <button class="botao botao-borda" id="botao-pdf" type="button">Salvar em PDF <svg class="icone"><use href="#i-baixar"/></svg></button>
+          </div>
+        </div>
+
+        <div class="retrato" id="retrato">
+          <div class="retrato-contorno"></div>
+          <div class="retrato-foto">
+            <!-- Desenho provisório: some quando existir img/foto.jpg -->
+            <svg class="retrato-provisorio" viewBox="0 0 300 380" aria-hidden="true">
+              <circle cx="150" cy="160" r="58"/>
+              <path d="M30 380c0-84 50-134 120-134s120 50 120 134Z"/>
+            </svg>
+            <img id="foto" src="img/foto.jpg" alt="Foto de Vanessa Andrade">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 2. EXPERIÊNCIA ===== -->
+    <section class="secao" id="experiencia">
+      <div class="titulo revelar">
+        <span class="titulo-icone"><svg class="icone"><use href="#i-maleta"/></svg></span>
+        <h2>Experiência profissional</h2>
+      </div>
+
+      <!-- Para adicionar um emprego, copie um <li> inteiro -->
+      <ol class="linha-tempo" id="linha-tempo">
+        <li class="revelar">
+          <p class="periodo">Out/2025 a Nov/2026</p>
+          <div class="vaga">
+            <h3>Product Owner, Open Finance</h3>
+            <p class="lugar">MagaluPay Instituição de Pagamentos</p>
+            <ul>
+              <li>Conduzi discovery e priorização de melhorias na Plataforma de Coleta de Métricas (PCM) e na jornada do cliente.</li>
+              <li>Coordenei adequações de produto sob as óticas regulatória, de auditoria e de segurança da informação.</li>
+              <li>Apliquei IA ao discovery, ao refinamento técnico, à pesquisa de mercado e à análise de documentação regulatória.</li>
+              <li>Representei a MagaluPay em eventos como Febraban Tech 2026, VTEX Day e o encontro do Iniciador.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="revelar">
+          <p class="periodo">Nov/2023 a Set/2025</p>
+          <div class="vaga">
+            <h3>Coordenadora de Operações</h3>
+            <p class="lugar">MagaluPay Instituição de Pagamentos</p>
+            <ul>
+              <li>Coordenei três frentes de operação: Governança de Atendimento, Fábrica e Delivery, incluindo os fornecedores terceirizados.</li>
+              <li>Ganhei eficiência e escala com novos procedimentos operacionais (POPs), automação de processos e gestão ativa de SLAs.</li>
+              <li>Mitiguei falhas operacionais mapeando processos em interface direta com Risco e Compliance.</li>
+              <li>Respondi pelo controle e repasse de NPS às áreas impactadas.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="revelar">
+          <p class="periodo">Nov/2020 a Nov/2023</p>
+          <div class="vaga">
+            <h3>Supervisora de Backoffice</h3>
+            <p class="lugar">MagaluPay Instituição de Pagamentos</p>
+            <ul>
+              <li>Liderei o Suporte Nível 2, responsável por retenção de clientes e demandas de alta complexidade.</li>
+              <li>Participei da implementação do Pix, da Conta Digital e do atendimento aos terminais POS.</li>
+              <li>Transformei indicadores (NPS, CSAT, TMA) em planos de melhoria da experiência do usuário.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="revelar">
+          <p class="periodo">Out/2014 a Out/2020</p>
+          <div class="vaga">
+            <h3>Supervisora de Atendimento</h3>
+            <p class="lugar">MagaluPay Instituição de Pagamentos</p>
+            <ul>
+              <li>Respondi pelas equipes de Chat, E-mail e Voz nos produtos Conta Digital e POS.</li>
+              <li>Desenvolvi equipes híbridas com feedbacks individuais, treinamentos contínuos e gestão de clima.</li>
+              <li>Conduzi o suporte técnico de terminais e fluxos financeiros, usando análise de causa raiz para elevar o NPS.</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ===== 3. FORMAÇÃO ===== -->
+    <section class="faixa" id="formacao">
+      <div class="secao">
+        <div class="titulo revelar">
+          <span class="titulo-icone"><svg class="icone"><use href="#i-formacao"/></svg></span>
+          <h2>Formação e certificações</h2>
+        </div>
+        <div class="cursos">
+          <article class="curso revelar">
+            <p class="periodo">Dez/2026 a Dez/2027</p>
+            <div>
+              <h3>Estratégia e Desenvolvimento de Soluções de IA</h3>
+              <p class="lugar">Pós-graduação</p>
+            </div>
+            <p class="situacao">Em andamento</p>
+          </article>
+          <article class="curso revelar">
+            <p class="periodo">2022 a 2023</p>
+            <div>
+              <h3>Processos Gerenciais</h3>
+              <p class="lugar">Unicid</p>
+            </div>
+          </article>
+          <article class="curso revelar">
+            <p class="periodo">Certificações</p>
+            <div>
+              <h3>Risco e Compliance, LGPD e Segurança da Informação</h3>
+            </div>
+          </article>
+          <article class="curso revelar">
+            <p class="periodo">Domínio de negócio</p>
+            <ul class="etiquetas"><li>Open Finance</li><li>Pix</li><li>Conta Digital</li><li>Cartões pré-pagos e de crédito</li><li>BaaS</li><li>Chargeback</li><li>KYC</li><li>Regulatório</li></ul>
+          </article>
+          <article class="curso revelar">
+            <p class="periodo">Métodos e ferramentas</p>
+            <ul class="etiquetas"><li>Scrum</li><li>Kanban</li><li>Gestão de backlog</li><li>Discovery</li><li>Claude</li><li>Gemini</li><li>NotebookLM</li><li>Excel avançado</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 4. IDIOMAS ===== -->
+    <section class="secao" id="idiomas">
+      <div class="titulo revelar">
+        <span class="titulo-icone"><svg class="icone"><use href="#i-idiomas"/></svg></span>
+        <h2>Idiomas</h2>
+      </div>
+      <!-- Cada class="cheio" pinta um dos 5 blocos -->
+      <div class="idiomas">
+        <div class="idioma revelar">
+          <h3>Português</h3>
+          <p>Nativo</p>
+          <div class="nivel" aria-hidden="true"><span class="cheio" style="--i:0"></span><span class="cheio" style="--i:1"></span><span class="cheio" style="--i:2"></span><span class="cheio" style="--i:3"></span><span class="cheio" style="--i:4"></span></div>
+        </div>
+        <div class="idioma revelar">
+          <h3>Espanhol</h3>
+          <p>Básico</p>
+          <div class="nivel" aria-hidden="true"><span class="cheio" style="--i:0"></span><span style="--i:1"></span><span style="--i:2"></span><span style="--i:3"></span><span style="--i:4"></span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 5. PROJETOS ===== -->
+    <section class="secao" id="projetos">
+      <div class="titulo revelar">
+        <span class="titulo-icone"><svg class="icone"><use href="#i-projetos"/></svg></span>
+        <h2>Projetos</h2>
+      </div>
+      <div class="projetos">
+        <article class="projeto projeto-destaque revelar">
+          <svg class="icone projeto-icone"><use href="#i-conexao"/></svg>
+          <h3>Open Finance dentro de casa</h3>
+          <p>Atuei na linha de frente da internalização da detentora de contas do Open Finance na MagaluPay e na implementação da API de Pagamentos V5.</p>
+          <ul class="etiquetas"><li>Open Finance</li><li>API de Pagamentos V5</li><li>Regulatório</li></ul>
+        </article>
+        <article class="projeto revelar">
+          <svg class="icone projeto-icone"><use href="#i-celular"/></svg>
+          <h3>Jornada de pagamento no mobile</h3>
+          <p>Coordenei a migração do front-end da jornada de pagamento, de Web para Mobile.</p>
+          <ul class="etiquetas"><li>Open Finance</li><li>Mobile</li></ul>
+        </article>
+        <article class="projeto revelar">
+          <svg class="icone projeto-icone"><use href="#i-cartao"/></svg>
+          <h3>Migração dos cartões</h3>
+          <p>Coordenei a troca de processadora dos cartões pré-pagos e a mudança de bandeira, de Visa para Mastercard.</p>
+          <ul class="etiquetas"><li>Cartões</li><li>Processadora</li></ul>
+        </article>
+        <article class="projeto revelar">
+          <svg class="icone projeto-icone"><use href="#i-grafico"/></svg>
+          <h3>Cadastro Positivo com a Nuclea</h3>
+          <p>Coordenei a integração com a Nuclea, meu primeiro projeto técnico.</p>
+          <ul class="etiquetas"><li>Integração</li><li>Cadastro Positivo</li></ul>
+        </article>
+        <article class="projeto revelar">
+          <svg class="icone projeto-icone"><use href="#i-site"/></svg>
+          <h3>BaaS e site de atendimento</h3>
+          <p>Coordenei a desmobilização do produto BaaS e a migração do site de atendimento.</p>
+          <ul class="etiquetas"><li>BaaS</li><li>Atendimento</li></ul>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== CONTATO ===== -->
+  <footer class="rodape">
+    <div class="rodape-conteudo">
+      <h2>Vamos conversar?</h2>
+      <ul class="contatos">
+        <li><a href="mailto:vanessa.andrade.980980@gmail.com"><svg class="icone"><use href="#i-email"/></svg>vanessa.andrade.980980@gmail.com</a></li>
+        <li><a href="tel:+5511989945440"><svg class="icone"><use href="#i-celular"/></svg>(11) 98994-5440</a></li>
+        <li><a href="https://www.linkedin.com/in/vanessa-andrade-b18a64b5" target="_blank" rel="noopener"><svg class="icone"><use href="#i-linkedin"/></svg>vanessa-andrade-b18a64b5</a></li>
+        <li><span><svg class="icone"><use href="#i-local"/></svg>Santana de Parnaíba, SP</span></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
